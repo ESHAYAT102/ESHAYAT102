@@ -35,12 +35,4 @@ Designer & Developer
     <source media="(prefers-color-scheme: dark)" srcset="./cards/streaks-dark.svg">
     <img width="400" alt="GitHub streaks" src="./cards/streaks-light.svg">
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./cards/repos-dark.svg">
-    <img width="400" alt="GitHub repos" src="./cards/repos-light.svg">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./cards/downloads-dark.svg">
-    <img width="400" alt="GitHub downloads" src="./cards/downloads-light.svg">
-  </picture>
 </p>
