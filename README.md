@@ -24,14 +24,6 @@ Designer & Developer
     <img width="400" alt="GitHub summary" src="./cards/summary-light.svg">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./cards/languages-dark.svg">
-    <img width="400" alt="GitHub languages" src="./cards/languages-light.svg">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./cards/weekly-dark.svg">
-    <img width="400" alt="GitHub weekly" src="./cards/weekly-light.svg">
-  </picture>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./cards/streaks-dark.svg">
     <img width="400" alt="GitHub streaks" src="./cards/streaks-light.svg">
   </picture>
