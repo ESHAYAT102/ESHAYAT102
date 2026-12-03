@@ -5,9 +5,7 @@ Designer & Developer
 
 *   🌍  I'm based in Bangladesh
 *   🖥️  See my portfolio [here](https://eshayat.com)
-*   🚀  I'm currently working on [Xenon](https://xenon.eshayat.com)
 *   ✉️  You can contact me at [contact@eshayat.com](mailto:contact@eshayat.com)
-*   🧠  I'm currently learning Go, and Python
 *   👥  I'm looking to collaborate on designs & frontend projects
 
 ### Certificates
