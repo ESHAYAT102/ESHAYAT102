@@ -7,17 +7,6 @@ Designer & Developer
 *   🖥️  See my portfolio [here](https://eshayat.com)
 *   ✉️  You can contact me at [contact@eshayat.com](mailto:contact@eshayat.com)
 
-### Certificates
-
-<img width="256" src="./certificates/Linux_BootDEV.jpeg"> <span width="64px">
-
-<img width="256" src="./certificates/PH_B11.png"> <span width="64px"></span> <img width="256" src="./certificates/AI_Python.png">
-
-<img width="256" src="./certificates/Junior_Web_Developer.png"> <span width="64px"></span> <img width="256" src="./certificates/Junior_Python_Programmer.png">
-
-
-### GitHub Stats
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./cards/summary-dark.svg">
@@ -28,3 +17,11 @@ Designer & Developer
     <img width="400" alt="GitHub streaks" src="./cards/streaks-light.svg">
   </picture>
 </p>
+
+### Certificates
+
+<img width="256" src="./certificates/Linux_BootDEV.jpeg"> <span width="64px">
+
+<img width="256" src="./certificates/PH_B11.png"> <span width="64px"></span> <img width="256" src="./certificates/AI_Python.png">
+
+<img width="256" src="./certificates/Junior_Web_Developer.png"> <span width="64px"></span> <img width="256" src="./certificates/Junior_Python_Programmer.png">
