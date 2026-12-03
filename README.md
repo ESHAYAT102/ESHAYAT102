@@ -1,11 +1,7 @@
-Hi 👋 My name is Eshayat Al-Wasiu
+Hi 👋 I'm Eshayat
 =========================================================================================================================================
 
 Designer & Developer
-
-*   🌍  I'm based in Bangladesh
-*   🖥️  See my portfolio [here](https://eshayat.com)
-*   ✉️  You can contact me at [contact@eshayat.com](mailto:contact@eshayat.com)
 
 <p align="center">
   <picture>
