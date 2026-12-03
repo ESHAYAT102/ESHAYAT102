@@ -6,7 +6,6 @@ Designer & Developer
 *   🌍  I'm based in Bangladesh
 *   🖥️  See my portfolio [here](https://eshayat.com)
 *   ✉️  You can contact me at [contact@eshayat.com](mailto:contact@eshayat.com)
-*   👥  I'm looking to collaborate on designs & frontend projects
 
 ### Certificates
 
