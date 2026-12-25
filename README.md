@@ -1,7 +1,37 @@
 Hi 👋 I'm Eshayat
 =========================================================================================================================================
 
-Designer & Developer
+Designer and developer from Bangladesh building Linux desktops, terminal tools and web apps.
+
+**[See my portfolio →](https://eshayat.com)**
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ESHAYAT102/eshOS"><img src="https://raw.githubusercontent.com/ESHAYAT102/eshOS/HEAD/docs/screenshots/welcome.webp" alt="The eshOS welcome card on the desktop"></a>
+<h3><a href="https://github.com/ESHAYAT102/eshOS">eshOS</a></h3>
+An Arch Linux system with a Hyprland desktop. The menu, search, notifications and settings all open from one island, so there is no bar or dock.
+<br><br><a href="https://eshos.eshayat.com">Website</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ESHAYAT102/remail"><img src="https://raw.githubusercontent.com/ESHAYAT102/remail/HEAD/docs/screenshots/inbox.webp" alt="The Remail inbox"></a>
+<h3><a href="https://github.com/ESHAYAT102/remail">Remail</a></h3>
+A web email client for your own domain, built on Resend. Every message waits 30 seconds before it goes out, so you can undo it.
+<br><br><a href="https://mail.eshayat.com">Open the app</a>
+</td>
+</tr>
+</table>
+
+- **[portfolio](https://github.com/ESHAYAT102/portfolio)**: one swarm of metal boxes forms everything on the page, from the wordmark to the photo wall. [Live site](https://eshayat.com)
+- **[e3code](https://github.com/ESHAYAT102/e3code)**: T3 Code in your terminal, with the same projects, chats and threads as the app. [Install](https://github.com/ESHAYAT102/e3code#install)
+- **[argus](https://github.com/ESHAYAT102/argus)**: keeps environment variables in sync across projects from the command line. [Install](https://github.com/ESHAYAT102/argus#install)
+- **[dotfiles](https://github.com/ESHAYAT102/dotfiles)**: my Omarchy and Hyprland setup, with an installer. [Usage](https://github.com/ESHAYAT102/dotfiles#usage)
+
+## Activity
+
+<sub>Snapshot from 3 December 2026.</sub>
 
 <p align="center">
   <picture>
